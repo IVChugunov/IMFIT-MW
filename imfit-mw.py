@@ -102,8 +102,12 @@ def load_data(config):
         else:
             psf = None
 
+        mask_from_data = ~(np.isfinite(image) * np.isfinite(sigma))
+
         if mask_path is not None:
-            mask = fits.getdata(mask_path)
+            mask = fits.getdata(mask_path) + mask_from_data
+        elif np.sum(mask_from_data) != 0:
+            mask = mask_from_data
         else:
             mask = None
 
