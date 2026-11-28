@@ -329,4 +329,4 @@ IMFIT-MW is based on [IMFIT](http://www.mpe.mpg.de/~erwin/code/imfit/) by Peter 
 
 The multiwavelength parametrization is largely inspired by [GALFITM](https://www.nottingham.ac.uk/astronomy/megamorph/) and its description by [Vika et al. (2013)](https://ui.adsabs.harvard.edu/abs/2013MNRAS.435..623V).
 
-The work describing IMFIT-MW is [Chugunov, accepted to Astronomy & Computing](https://ui.adsabs.harvard.edu/abs/2026arXiv261010231C/). If you use IMFIT-MW in your research, please cite the corresponding publication. Any comments and suggestions are welcome.
+The work describing IMFIT-MW is [Chugunov, 2027](https://scixplorer.org/abs/2027A%26C....5801209C/abstract). If you use IMFIT-MW in your research, please cite the corresponding publication. Any comments and suggestions are welcome.
